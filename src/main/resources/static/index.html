@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TubeTrack - Rastreabilidade</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>TubeTrack</h1>
+    <p>Sistema de rastreabilidade de tubos</p>
+</header>
+
+<main>
+
+    <div class="dashboard">
+        <div class="indicador total">
+            <span>Tubos cadastrados</span>
+            <strong id="totalTubos">0</strong>
+        </div>
+
+        <div class="indicador completos">
+            <span>Tubos completos</span>
+            <strong id="tubosCompletos">0</strong>
+        </div>
+
+        <div class="indicador incompletos">
+            <span>Tubos incompletos</span>
+            <strong id="tubosIncompletos">0</strong>
+        </div>
+    </div>
+
+    <section>
+        <h2>Cadastrar tubo</h2>
+
+        <form id="formTubo">
+            <input type="text" id="codigo"
+                   placeholder="Código (3001/2647)" required>
+
+            <input type="number" id="diametro"
+                   placeholder="Diâmetro" step="any" required>
+
+            <input type="number" id="comprimento"
+                   placeholder="Comprimento" step="any" required>
+
+            <input type="text" id="destino"
+                   placeholder="Destino" required>
+
+            <input type="text" id="lote"
+                   placeholder="Lote do tubo" required>
+
+            <button type="submit">Cadastrar tubo</button>
+        </form>
+
+        <p id="mensagem"></p>
+    </section>
+
+    <section>
+        <h2>Cadastrar sensor</h2>
+
+        <form id="formSensor">
+            <input type="text" id="codigoSensor"
+                   placeholder="Código do tubo (3003/2647)" required>
+
+            <select id="corSensor" required>
+                <option value="">Selecione a cor</option>
+                <option value="Preto">Preto</option>
+                <option value="Verde">Verde</option>
+                <option value="Azul">Azul</option>
+                <option value="Vermelho">Vermelho</option>
+            </select>
+
+            <input type="number" id="loteSensor"
+                   placeholder="Lote do sensor" required>
+
+            <input type="number" id="serieSensor"
+                   placeholder="Número de série" required>
+
+            <button type="submit">Cadastrar sensor</button>
+        </form>
+
+        <p id="mensagemSensor"></p>
+    </section>
+
+    <section>
+        <h2>Cadastrar placa eletrônica</h2>
+
+        <form id="formPlaca">
+            <input type="text" id="codigoPlaca"
+                   placeholder="Código do tubo (3003/2647)" required>
+
+            <input type="number" id="lotePlaca"
+                   placeholder="Lote da placa" required>
+
+            <input type="number" id="seriePlaca"
+                   placeholder="Número de série da placa" required>
+
+            <button type="submit">Cadastrar placa</button>
+        </form>
+
+        <p id="mensagemPlaca"></p>
+    </section>
+
+
+    <section>
+        <h2>Tubos cadastrados</h2>
+
+        <div class="busca">
+            <input
+                    type="text"
+                    id="codigoBusca"
+                    placeholder="Digite o código do tubo (3003/2647)"
+            >
+
+            <button id="btnBuscar" type="button">
+                Buscar tubo
+            </button>
+        </div>
+
+        <p id="mensagemBusca"></p>
+
+        <button id="btnListar">Atualizar lista</button>
+        <div id="listaTubos"></div>
+    </section>
+</main>
+
+</body>
+</html>

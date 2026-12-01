@@ -5,6 +5,8 @@ import java.util.List;
 
 public class Tubo {
 
+    private Placa placa;
+
     private String codigo;
     private double diametro;
     private double comprimento;
@@ -42,6 +44,14 @@ public class Tubo {
 
     public String getLote() {
         return lote;
+    }
+
+    public Placa getPlaca() {
+        return placa;
+    }
+
+    public void setPlaca(Placa placa) {
+        this.placa = placa;
     }
 
     public List<Sensor> getSensores() {

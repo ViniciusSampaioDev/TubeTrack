@@ -1,0 +1,285 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #142d48;
+    color: white;
+    padding: 28px 5%;
+    border-bottom: 4px solid #2563eb;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #b6c9df;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1400px;
+    margin: 25px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+section {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px #00000008;
+}
+
+section:last-child {
+    grid-column: 1 / -1;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 19px;
+    color: #142d48;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #2563eb15;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.busca {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.busca input {
+    flex: 1;
+}
+
+#listaTubos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tubo {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 8px;
+    padding: 20px;
+    overflow-wrap: anywhere;
+}
+
+.tubo h3 {
+    margin-top: 0;
+    color: #142d48;
+}
+
+.tubo p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.tubo ul {
+    padding-left: 20px;
+}
+
+.tubo li {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+#mensagem,
+#mensagemSensor,
+#mensagemPlaca,
+#mensagemBusca {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #listaTubos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 0 12px;
+    }
+
+    .busca {
+        flex-direction: column;
+    }
+}
+
+
+.dashboard {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.indicador {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.indicador span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.indicador strong {
+    font-size: 32px;
+}
+
+.total {
+    border-left-color: #2563eb;
+    color: #2563eb;
+}
+
+.completos {
+    border-left-color: #15803d;
+    color: #15803d;
+}
+
+.incompletos {
+    border-left-color: #d97706;
+    color: #d97706;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.cabecalho-tubo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cabecalho-tubo h3 {
+    margin: 0;
+}
+
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-completo {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-incompleto {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tubo ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tubo li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sensor-cor {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.preto {
+    background: #252525;
+}
+
+.verde {
+    background: #16a34a;
+}
+
+.azul {
+    background: #2563eb;
+}
+
+.vermelho {
+    background: #dc2626;
+}
+
+

@@ -65,13 +65,77 @@ O projeto surgiu a partir da observação de um processo industrial real, identi
 | POST | /sensores?codigo= | Cadastrar sensor |
 | POST | /placas?codigo= | Cadastrar placa eletrônica |
 
-## Como executar
 
-1. Clone o repositório.
-2. Abra o projeto no IntelliJ IDEA.
-3. Aguarde o carregamento das dependências do Gradle.
-4. Execute a classe principal da aplicação Spring Boot.
-5. Acesse `http://localhost:8080` no navegador.
+## Como executar o projeto
+
+### Pré-requisitos
+
+- Java JDK 25 instalado.
+- Git instalado.
+- Conexão com a internet para o download inicial das dependências.
+- Navegador web.
+
+O projeto foi desenvolvido e testado utilizando Java 25.0.2 LTS e Gradle 9.8.2.
+
+Não é necessário instalar o Gradle separadamente, pois o projeto utiliza o Gradle Wrapper.
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/ViniciusSampaioDev/TubeTrack.git
+cd TubeTrack
+```
+
+### 2. Verificar a instalação do Java
+
+```bash
+java -version
+```
+
+### 3. Executar a aplicação
+
+No Windows (PowerShell):
+
+```powershell
+.\gradlew.bat bootRun
+```
+
+No Linux ou macOS:
+
+```bash
+chmod +x gradlew
+./gradlew bootRun
+```
+
+Na primeira execução, aguarde o download das dependências e a inicialização do servidor Spring Boot.
+
+### 4. Acessar a aplicação
+
+Após a inicialização do servidor, abra o navegador e acesse:
+
+http://localhost:8080
+
+A interface web será disponibilizada automaticamente, sem necessidade de executar o front-end separadamente.
+
+### Execução alternativa pelo IntelliJ IDEA
+
+1. Abra o IntelliJ IDEA.
+2. Selecione a opção Open.
+3. Abra a pasta do projeto clonado.
+4. Configure o JDK 25.
+5. Aguarde a sincronização do Gradle.
+6. Execute a classe principal da aplicação Spring Boot.
+7. Acesse http://localhost:8080 no navegador.
+
+### Observações
+
+- Não é necessário configurar um banco de dados.
+- Não é necessário utilizar Postman.
+- Os registros são armazenados temporariamente em memória.
+- Ao reiniciar a aplicação, os registros cadastrados serão perdidos.
+- Caso a porta 8080 esteja ocupada, encerre a aplicação que estiver utilizando essa porta antes de iniciar o TubeTrack.
+- Para encerrar o servidor pelo terminal, pressione Ctrl + C.
+
 
 ## Testes
 
